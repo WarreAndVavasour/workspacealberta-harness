@@ -37,7 +37,7 @@ await using harness = new DeepSeekHarness({
   profile: 'sdk',
   patches: ['./automation.cordis.yml'],
   provider: 'deepseek-official',
-  model: 'deepseek-v4-flash',
+  model: 'deepseek-flash',
   reasoningEffort: ReasoningEffortId('max'),
   maxTokens: 49_152,
 })
